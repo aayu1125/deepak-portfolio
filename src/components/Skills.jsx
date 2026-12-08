@@ -12,7 +12,7 @@ export default function Skills() {
           label="MY SKILLS"
           title="Technologies I use to"
           accent="build real projects."
-          sub="A balanced toolkit across front end, back end and content, built through coursework, projects and work experience."
+          sub="A balanced toolkit across front end, back end and content, built through coursework, a Django course and personal projects."
         />
         <div className="grid three">
           {skills.map((s, i) => {

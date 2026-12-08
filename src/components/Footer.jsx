@@ -15,7 +15,7 @@ export default function Footer() {
         <nav className="foot-links" aria-label="Footer">
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
+          <a href="#certificates">Certificates</a>
           <a href="#contact">Contact</a>
         </nav>
         <div className="socials">
