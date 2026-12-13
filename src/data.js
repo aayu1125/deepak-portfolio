@@ -12,12 +12,14 @@ export const profile = {
   location: 'Pokhara, Nepal',
   github: 'https://github.com/aayu1125',
   githubLabel: 'github.com/aayu1125',
+  instagram: 'https://www.instagram.com/kitsune_hades/',
+  instagramLabel: '@kitsune_hades',
   cv: '', // e.g. '/Deepak-Kumar-Kalwar-CV.pdf' after adding the file to /public
 }
 
 export const stats = [
   { value: '3.54', label: 'CGPA' },
-  { value: '4+', label: 'Web projects' },
+  { value: '5+', label: 'Web projects' },
   { value: '2027', label: 'Graduating' },
 ]
 
@@ -44,6 +46,18 @@ export const skills = [
 ]
 
 export const projects = [
+  {
+    title: 'AssignDesk',
+    type: 'Full-Stack · React + Node.js',
+    status: 'Completed',
+    description:
+      'An assignment management system for schools with separate student, teacher and administrator logins. Students attempt timed work and see marking criteria; teachers mark and choose whether AI help is allowed.',
+    highlights: ['Timed attempts and auto-marked MCQs', 'Notifications, calendar and gradebook', 'Teacher-controlled AI study helper'],
+    stack: ['React', 'Node.js', 'Express', 'PostgreSQL', 'JWT'],
+    repo: 'https://github.com/aayu1125/assigndesk',
+    live: '',
+    featured: true,
+  },
   {
     title: 'TrekNepal',
     type: 'Full-Stack · Django',

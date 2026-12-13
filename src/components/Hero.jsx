@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { FiGithub, FiMail, FiDownload, FiArrowRight, FiMapPin } from 'react-icons/fi'
+import { FiGithub, FiInstagram, FiMail, FiDownload, FiArrowRight, FiMapPin } from 'react-icons/fi'
 import { profile, stats } from '../data'
 
 function Typed({ words }) {
@@ -59,6 +59,7 @@ export default function Hero() {
           <div className="hero-meta reveal" style={{ '--d': '400ms' }}>
             <div className="socials">
               <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><FiGithub /></a>
+              <a href={profile.instagram} target="_blank" rel="noreferrer" aria-label="Instagram"><FiInstagram /></a>
               <a href={`mailto:${profile.email}`} aria-label="Email"><FiMail /></a>
             </div>
             <span className="loc"><FiMapPin /> {profile.location}</span>

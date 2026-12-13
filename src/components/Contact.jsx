@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { FiMail, FiPhone, FiMapPin, FiGithub, FiSend } from 'react-icons/fi'
+import { FiMail, FiPhone, FiMapPin, FiGithub, FiInstagram, FiSend } from 'react-icons/fi'
 import SectionHead from './SectionHead'
 import { profile } from '../data'
 
@@ -26,6 +26,7 @@ export default function Contact() {
     { icon: <FiMail />, label: 'EMAIL', value: profile.email, href: `mailto:${profile.email}` },
     { icon: <FiPhone />, label: 'PHONE', value: profile.phone, href: `tel:+977${profile.phone}` },
     { icon: <FiGithub />, label: 'GITHUB', value: profile.githubLabel, href: profile.github },
+    { icon: <FiInstagram />, label: 'INSTAGRAM', value: profile.instagramLabel, href: profile.instagram },
     { icon: <FiMapPin />, label: 'LOCATION', value: profile.location },
   ]
 
