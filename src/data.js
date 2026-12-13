@@ -61,7 +61,7 @@ export const projects = [
   {
     title: 'TrekNepal',
     type: 'Full-Stack · Django',
-    status: 'In progress',
+    status: 'Completed',
     description:
       'A trek guide web application where visitors can browse treks, read reviews and follow a travel blog. Built with Django and a responsive, modern interface.',
     highlights: ['Trek listings and detail pages', 'Reviews and blog content', 'Django models, views and templates'],
