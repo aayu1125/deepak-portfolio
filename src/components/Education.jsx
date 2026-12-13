@@ -17,7 +17,7 @@ export default function Education() {
                   <span className="pill">{e.detail}</span>
                 </div>
                 <h3>{e.title}</h3>
-                <p className="company">{e.place} · {e.city}</p>
+                <p className="company">{e.city ? `${e.place} · ${e.city}` : e.place}</p>
                 <p>{e.text}</p>
               </article>
             </div>

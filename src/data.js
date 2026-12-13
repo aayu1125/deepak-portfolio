@@ -6,7 +6,7 @@ export const profile = {
   roles: ['Django Developer', 'Front-End Developer', 'Python Developer'],
   headline: 'Full-Stack Developer',
   intro:
-    'BSc IT student in Pokhara, Nepal. I build clean, responsive web applications with Django and JavaScript, with a working knowledge of SEO.',
+    'BSc IT student at Asia Pacific University (APU). I build clean, responsive web applications with Django and JavaScript, with a working knowledge of SEO.',
   email: 'roy353858@gmail.com',
   phone: '9817191094',
   location: 'Pokhara, Nepal',
@@ -25,7 +25,7 @@ export const stats = [
 
 export const about = {
   paragraphs: [
-    'I am a second-year BSc IT student at Infomax College of IT and Management in Pokhara, focused on web development. My work centres on Django for the back end and HTML, CSS and JavaScript for responsive, user-friendly interfaces.',
+    'I am a second-year BSc IT student at Asia Pacific University (APU), focused on web development. My work centres on Django for the back end and HTML, CSS and JavaScript for responsive, user-friendly interfaces.',
     'I completed a 2-month Python Django Full Stack Development course at Swift Academy, and I have working knowledge of SEO, which helps me build pages that are well structured and easy to find.',
     'I am looking for an internship where I can contribute to real web projects, learn from experienced developers and keep growing as a full-stack developer.',
   ],
@@ -81,7 +81,7 @@ export const projects = [
     live: '',
   },
   {
-    title: 'Infomax College Website',
+    title: 'College Website',
     type: 'Front-End · Class Project',
     status: 'Completed',
     description:
@@ -130,8 +130,8 @@ export const awards = [
 export const education = [
   {
     title: 'BSc in Information Technology',
-    place: 'Infomax College of IT and Management',
-    city: 'Pokhara, Nepal',
+    place: 'Asia Pacific University (APU)',
+    city: '',
     period: '2024 – 2027',
     detail: 'CGPA 3.54 · 97% attendance',
     text: 'Second year. Coursework in web development, programming and database management.',
