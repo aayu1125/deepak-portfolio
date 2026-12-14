@@ -19,7 +19,7 @@ export const profile = {
 
 export const stats = [
   { value: '3.54', label: 'CGPA' },
-  { value: '5+', label: 'Web projects' },
+  { value: '6+', label: 'Projects' },
   { value: '2027', label: 'Graduating' },
 ]
 
@@ -46,6 +46,18 @@ export const skills = [
 ]
 
 export const projects = [
+  {
+    title: 'Tapedeck',
+    type: 'Developer Tool · TypeScript + Node.js',
+    status: 'Completed',
+    description:
+      'A tool for people who build AI agents. It records agent runs, turns a failed run into a replayable test, and breaks the agent\'s tools on purpose to give a 0-100 reliability score for CI.',
+    highlights: ['Chaos replay: timeouts, empty and malformed tool results', 'Offline replay tests with no API cost', 'React dashboard, CLI and 69 automated tests'],
+    stack: ['TypeScript', 'Node.js', 'Fastify', 'SQLite', 'React'],
+    repo: 'https://github.com/aayu1125/tapedeck',
+    live: '',
+    featured: true,
+  },
   {
     title: 'AssignDesk',
     type: 'Full-Stack · React + Node.js',
