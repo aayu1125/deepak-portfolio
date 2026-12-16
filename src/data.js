@@ -19,7 +19,7 @@ export const profile = {
 
 export const stats = [
   { value: '3.54', label: 'CGPA' },
-  { value: '6+', label: 'Projects' },
+  { value: '7+', label: 'Projects' },
   { value: '2027', label: 'Graduating' },
 ]
 
@@ -46,6 +46,18 @@ export const skills = [
 ]
 
 export const projects = [
+  {
+    title: 'Sallyport',
+    type: 'Security Tool · TypeScript + Node.js',
+    status: 'Completed',
+    description:
+      'A security gate that sits between an AI agent and its MCP tools. It blocks data leaks that happen across several tool calls, hides tools that secretly change, asks a person before risky actions, and keeps a tamper-evident log.',
+    highlights: ['Blocks the private data + untrusted content + outbound call attack', 'Policy simulator replays past calls against a new policy', 'Hash-chained audit log, dashboard and 78 automated tests'],
+    stack: ['TypeScript', 'Node.js', 'MCP', 'YAML', 'Vitest'],
+    repo: 'https://github.com/aayu1125/sallyport',
+    live: '',
+    featured: true,
+  },
   {
     title: 'Tapedeck',
     type: 'Developer Tool · TypeScript + Node.js',
