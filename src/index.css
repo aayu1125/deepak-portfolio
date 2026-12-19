@@ -160,12 +160,11 @@ main, .footer { position: relative; z-index: 1; }
 .skill .icon-box { margin-bottom: 4px; }
 .skill .tags { margin-top: auto; padding-top: 6px; }
 
-/* Projects: every card gets its own colour from --ph (hue) */
-.card.project { --pa: hsl(var(--ph) 90% 72%); background: linear-gradient(145deg, hsl(var(--ph) 62% 24% / 0.92) 0%, hsl(calc(var(--ph) + 28) 55% 12% / 0.95) 100%); border-color: hsl(var(--ph) 85% 65% / 0.38); }
-.card.project:hover { border-color: hsl(var(--ph) 90% 70% / 0.8); box-shadow: 0 24px 50px -22px hsl(var(--ph) 90% 55% / 0.55); }
-.card.project .num, .card.project .highlights svg, .card.project .project-links a { color: var(--pa); }
-.card.project .pill { background: hsl(var(--ph) 85% 60% / 0.18); color: var(--pa); border-color: hsl(var(--ph) 85% 65% / 0.4); }
-.card.project h3 { color: #fff; } .card.project p, .card.project .status { color: rgba(255, 255, 255, 0.78); }
+/* Projects: light theme only, each card has its own colour from --ph (hue) */
+.card.project { --pa: var(--a2); }
+:root[data-theme='light'] .card.project .num, :root[data-theme='light'] .card.project .highlights svg, :root[data-theme='light'] .card.project .project-links a { color: var(--pa); }
+:root[data-theme='light'] .card.project .pill { background: hsl(var(--ph) 85% 60% / 0.18); color: var(--pa); border-color: hsl(var(--ph) 60% 50% / 0.4); }
+:root[data-theme='light'] .card.project:hover { border-color: hsl(var(--ph) 70% 45% / 0.7); box-shadow: 0 24px 50px -24px hsl(var(--ph) 80% 50% / 0.5); }
 :root[data-theme='light'] .card.project { --pa: hsl(var(--ph) 80% 32%); background: linear-gradient(145deg, hsl(var(--ph) 85% 93%) 0%, hsl(calc(var(--ph) + 28) 80% 86%) 100%); border-color: hsl(var(--ph) 60% 50% / 0.35); }
 :root[data-theme='light'] .card.project h3 { color: #1a1a1a; }
 :root[data-theme='light'] .card.project p, :root[data-theme='light'] .card.project .status { color: #3b3b3b; }
