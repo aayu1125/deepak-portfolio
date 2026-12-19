@@ -17,7 +17,7 @@ export default function Projects() {
             <article
               key={p.title}
               className={`card project reveal ${p.featured ? 'featured' : ''}`}
-              style={{ '--d': `${(i % 3) * 90}ms` }}
+              style={{ '--d': `${(i % 3) * 90}ms`, '--ph': p.hue ?? 200 }}
             >
               <div className="project-top">
                 <span className="num">0{i + 1}</span>

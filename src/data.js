@@ -48,6 +48,7 @@ export const skills = [
 export const projects = [
   {
     title: 'Sallyport',
+    hue: 172,
     type: 'Security Tool · TypeScript + Node.js',
     status: 'Completed',
     description:
@@ -60,6 +61,7 @@ export const projects = [
   },
   {
     title: 'Tapedeck',
+    hue: 265,
     type: 'Developer Tool · TypeScript + Node.js',
     status: 'Completed',
     description:
@@ -72,6 +74,7 @@ export const projects = [
   },
   {
     title: 'AssignDesk',
+    hue: 215,
     type: 'Full-Stack · React + Node.js',
     status: 'Completed',
     description:
@@ -84,6 +87,7 @@ export const projects = [
   },
   {
     title: 'TrekNepal',
+    hue: 145,
     type: 'Full-Stack · Django',
     status: 'Completed',
     description:
@@ -96,6 +100,7 @@ export const projects = [
   },
   {
     title: 'Hotel Booking Website',
+    hue: 28,
     type: 'Front-End · Group Project',
     status: 'Completed',
     description:
@@ -106,6 +111,7 @@ export const projects = [
   },
   {
     title: 'College Website',
+    hue: 340,
     type: 'Front-End · Class Project',
     status: 'Completed',
     description:
@@ -116,6 +122,7 @@ export const projects = [
   },
   {
     title: 'Photographer Portfolio',
+    hue: 48,
     type: 'Front-End · Personal',
     status: 'Completed',
     description:
